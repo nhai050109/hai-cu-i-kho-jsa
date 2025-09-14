@@ -1,0 +1,116 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+}
+
+header {
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.logo span {
+    color: orange;
+}
+
+.top-bar input {
+    padding: 8px;
+    width: 300px;
+}
+
+.top-bar button {
+    padding: 8px 16px;
+    background: orange;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.icons span {
+    margin-left: 20px;
+}
+
+.menu {
+    background: #f1f1f1;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+.banner {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 60px;
+    position: relative;
+}
+
+.left-arrow, .right-arrow {
+    font-size: 24px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.content {
+    max-width: 400px;
+}
+
+.promo {
+    color: red;
+    margin-bottom: 10px;
+}
+
+.discount {
+    margin: 20px 0;
+    color: green;
+    font-weight: bold;
+}
+
+.discount span {
+    font-size: 24px;
+}
+
+.buy {
+    background: orange;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.product-img img {
+    width: 250px;
+    border-radius: 50%;
+    border: 8px solid orange;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+}
